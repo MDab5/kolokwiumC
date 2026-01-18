@@ -17,11 +17,13 @@ int sequence_calc(int n) {
     return wynik;
 }
 
-int main() {
+int main(void) {
     int n = 0;
     printf("Podaj liczbe n: ");
     scanf("%d", &n);
 
     int wynik = sequence_calc(n);
     printf("%d", wynik);
+
+    return 0;
 }

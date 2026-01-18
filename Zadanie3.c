@@ -20,7 +20,7 @@ int calculate_score(const char *str) {
     return sum;
 }
 
-int main() {
+int main(void) {
     char str[20];
     scanf("%s", str);
 

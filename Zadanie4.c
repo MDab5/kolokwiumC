@@ -30,7 +30,7 @@ void matrix_transform(const int src[5][5], int dest[5][5]) {
     }
 }
 
-int main() {
+int main(void) {
     int src[5][5];
     int dest[5][5];
 

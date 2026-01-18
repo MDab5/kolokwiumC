@@ -27,7 +27,7 @@ int number_simulation(int n) {
     return steps;
 }
 
-int main() {
+int main(void) {
     int n = 0;
     printf("Podaj liczbe n: ");
     scanf("%d", &n);
